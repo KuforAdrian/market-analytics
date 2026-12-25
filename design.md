@@ -75,6 +75,38 @@ Proposed tables:
 - Validate Mandi price matching.
 - Flag records with missing or estimated quality values.
 
+### Detailed Data Validation Rules
+
+1. Transaction Uniqueness:
+   Identify repeated transaction numbers and distinguish exact duplicates from genuine separate transactions.
+
+2. Quantity Validation:
+   Check for zero, negative and invalid purchase quantities.
+
+3. Rate Validation:
+   Verify purchase rates and standardise per kg and per quintal units.
+
+4. Amount Validation:
+   Compare recorded transaction amounts with calculated amounts and flag differences.
+
+5. Date Validation:
+   Identify missing and invalid transaction dates.
+
+6. Quality Validation:
+   Identify missing, text-based and invalid moisture and foreign matter values.
+
+7. Market Price Validation:
+   Check whether the corresponding daily Indore Mandi modal price is available.
+
+8. Monthly Reconciliation:
+   Compare transaction counts and purchase totals across all twelve monthly files.
+
+9. Wet Moisture Flag:
+   Apply the client-confirmed 14% assumption and flag affected records.
+
+10. Data Privacy:
+    Ensure farmer personal information is protected in analytical outputs.
+
 7. Decision Log
 
 All assumptions and pending business decisions will be documented.

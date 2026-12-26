@@ -187,7 +187,8 @@ Proposed tables:
 2. Treat 14% moisture as the wet threshold and flag affected records.
 3. Analyse Black Soybean separately.
 4. Include agent commission of ₹15 per quintal.
-
+| Standard Quality Benchmark | Moisture: 10%, Foreign Matter: 2% | Confirmed in BRD |
+| Mandi Price Comparison | Use same-day Indore mandi modal price for comparison. Dewas market prices should also be recorded for market-level analysis. | Indore comparison confirmed by client; Dewas comparison basis to be verified |
 ### Pending Decisions
 
 1. Payment Date and Days to Pay calculation.

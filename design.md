@@ -14,7 +14,21 @@ Input Files
 - Agmarknet Mandi price data.
 - Business Requirements Document (BRD).
 - Existing Daily Soybean Purchase Register.
+### Data Cleaning and Standardization
 
+- Combine all twelve monthly purchase files.
+- Standardize column names, dates, quantities and rate units.
+- Identify duplicate records and handle missing or invalid values.
+- Standardize quality fields such as moisture and foreign matter.
+- Match purchase transactions with the corresponding daily Indore Mandi modal prices.
+
+### Final Analytical Output
+
+- Cleaned Purchase Transactions.
+- Standardized Mandi Price Data.
+- Quality Adjustment Analysis.
+- Plant Gate vs Mandi Price Comparison.
+- Purchase and Price Summary Reports.
 Data Processing
 
 - Load all twelve monthly purchase files.

@@ -36,6 +36,21 @@ Input Files
 - Deduction Validation Report.
 - Missing Market Dates Report.
 
+Measures
+
+The following measures will be defined once and calculated consistently across the project:
+
+1. Total Purchase Quantity: Total quantity purchased, converted into quintals.
+2. Purchase Value: Total purchase amount recorded for procurement transactions.
+3. Average Purchase Rate: Average purchase rate per quintal.
+4. Quality-Adjusted Purchase Rate: Purchase rate adjusted using the approved 14% moisture basis and applicable quality rules.
+5. Mandi Modal Price: Daily modal price per quintal for Indore and Dewas markets.
+6. Landed Cost: Purchase cost including applicable mandi fee, transport charges and agent commission.
+7. Below-MSP Purchase Share: Percentage of eligible purchase quantity or transactions below the applicable MSP.
+8. Farmer Payment Days: Number of days between purchase date and payment date.
+9. Deduction Difference: Difference between actual deductions and deductions calculated using approved business rules.
+10. Gate vs Mandi Cost Difference: Difference between comparable plant gate and mandi landed costs on the same per-quintal and quality basis.
+
 Gate vs Mandi Comparison
 
 - Compare plant gate and mandi purchases on the same per-quintal basis.

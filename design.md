@@ -38,13 +38,15 @@ Input Files
 
 Gate vs Mandi Comparison
 
-- Compare plant gate purchases with mandi purchases on a consistent per-quintal basis.
-- Include the applicable mandi fee of 1.5%, transport charges, and agent commission of Rs 15 per quintal in mandi landed cost.
+- Compare plant gate and mandi purchases on the same per-quintal basis.
+- Apply the same 14% moisture quality basis to both plant gate and mandi purchases.
+- Flag all purchase rows where moisture is above 14%.
+- Apply the same applicable quality-adjustment method to both sides of the comparison.
+- Include mandi fee of 1.5%, transport charges, and agent commission of Rs 15 per quintal in mandi landed cost.
 - Use Rs 40 per quintal transport for Indore and Rs 60 per quintal for Dewas.
-- Include the applicable moisture and foreign matter quality basis in the comparison.
-- Use 14% moisture as instructed by the client and flag affected purchase rows.
-- Show yellow soybean and black soybean separately. Do not compare black soybean with yellow soybean mandi prices.
-- Present the final comparison using landed cost, with all applicable charges clearly identified.
+- Apply the same cost components and comparison methodology consistently so that the two figures can be compared directly.
+- Analyse black soybean separately and do not compare it with yellow soybean prices.
+- Clearly show purchase price, quality adjustment, fees, transport, commission, and final landed cost in the analytical output.
 
 Black Soybean Analysis
 
@@ -134,12 +136,14 @@ Proposed tables:
 
 Standard Quality and Moisture Rules
 
-- Use 14% moisture as the basis for moisture-related analysis, as confirmed by the client.
-- Flag all purchase rows where the moisture value is 14% or where the record is marked as "wet", as applicable.
-- Keep Foreign Matter values recorded separately and validate them against the 2% benchmark specified in the BRD.
-- Do not silently modify original moisture or foreign matter values.
-- Record the treatment of affected rows in the data quality report.
-- The earlier 10% standard-quality benchmark requires clarification before applying any quality-adjustment calculation.     
+- Use 14% moisture as the only moisture basis for this project, as confirmed by the client.
+- Flag all purchase rows where moisture is above 14%
+- Do not use the earlier 10% moisture benchmark in any calculation, comparison, or analysis.
+- Preserve the original moisture values in the source data.
+- Record all flagged rows in the data quality report.
+- Apply the same 14% moisture basis consistently to both plant gate and mandi purchase comparisons.
+- Keep Foreign Matter values separately recorded and follow the applicable client-approved treatment.
+     
 4. Business Measures
 
 - Total Purchase Quantity.
@@ -216,12 +220,10 @@ Standard Quality and Moisture Rules
 2. Treat 14% moisture as the wet threshold and flag affected records.
 3. Analyse Black Soybean separately.
 4. Include agent commission of ₹15 per quintal.
-| Standard Quality Benchmark | Moisture: 10%, Foreign Matter: 2% | Confirmed in BRD |
-| Mandi Price Comparison | Use same-day Indore mandi modal price for comparison. Dewas market prices should also be recorded for market-level analysis. | Indore comparison confirmed by client; Dewas comparison basis to be verified |
-| Gate vs Mandi Comparison | Compare on a landed-cost basis, including applicable fees, transport, agent commission and quality basis. | Confirmed by client |
-| Moisture Basis | Use 14% moisture as instructed by the client and flag affected rows. | Confirmed by client |
-| Black Soybean | Analyse black soybean separately; do not compare it with yellow soybean prices. | Confirmed by client |
+| Moisture Basis | Use 14% as the only moisture basis. Flag all purchase rows above 14%. | Confirmed by client |
+| Black Soybean | Analyse black soybean separately. Do not compare it with yellow soybean prices. | Confirmed by client |
 | Agent Commission | Include Rs 15 per quintal in mandi landed cost. | Confirmed by client |
+| Undecided Requirements | Where the client has not specified a rule, use a clearly stated working assumption and record it for client review. | Working assumptions pending client confirmation |
 ### Pending Decisions
 
 1. Payment Date and Days to Pay calculation.
@@ -230,10 +232,13 @@ Standard Quality and Moisture Rules
 4. MSP Comparison Rules.
 5. Missing and Invalid Data Handling.
 All assumptions and pending business decisions will be documented.
-- Clarify how the earlier 10% standard moisture benchmark in the BRD should be reconciled with the client's instruction to use 14% moisture as the basis.
-- Confirm how the 2% foreign matter benchmark should be applied in quality-adjusted price calculations.
-- Record any additional assumptions made on undecided requirements and seek client confirmation.
 
+Pending Decisions and Working Assumptions
+
+Pending Point| Working Assumption| Confirmation Status
+Agent commission treatment in gate purchases| Assume no agent commission for direct plant gate purchases unless the client confirms otherwise.| Pending client confirmation
+Dewas mandi price comparison| Record Dewas daily modal prices separately. Use same-day Indore modal price as the primary comparison benchmark, as previously confirmed by the client.| Pending client confirmation
+Other undecided calculation or reporting rules| Follow the simplest practical approach, document the assumption in the Decision Log, and seek client confirmation before final implementation.| Pending client confirmation
 Each assumption will include:
 
 - Decision or assumption.

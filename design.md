@@ -17,10 +17,11 @@ Input Files
 ### Data Cleaning and Standardization
 
 - Combine all twelve monthly purchase files.
+- Convert all purchase quantities into quintals using the agreed conversion rules (1 bag = 60kg).
 - Standardize column names, dates, quantities and rate units.
 - Identify duplicate records and handle missing or invalid values.
 - Standardize quality fields such as moisture and foreign matter.
-- Match purchase transactions with the corresponding daily Indore Mandi modal prices.
+- Match purchase transactions with the Match purchase transactions with the corresponding daily Indore and Dewas Mandi modal prices, wherever applicable.
 
 ### Final Analytical Output
 
@@ -29,6 +30,11 @@ Input Files
 - Quality Adjustment Analysis.
 - Plant Gate vs Mandi Price Comparison.
 - Purchase and Price Summary Reports.
+- Below-MSP Purchase Analysis.
+- Landed Cost Analysis including applicable mandi fees and transport.
+- Farmer Payment Days Analysis.
+- Deduction Validation Report.
+- Missing Market Dates Report.
 Data Processing
 
 - Load all twelve monthly purchase files.

@@ -141,6 +141,12 @@ Proposed tables:
 - Check consistency across monthly files.
 - Validate Mandi price matching.
 - Flag records with missing or estimated quality values.
+- Validate quantity conversion into quintals (1 bag = 60 kg).
+- Validate moisture and foreign matter values against standard quality benchmarks (10% moisture and 2% foreign matter).
+- Verify mandi fee (1.5%) and applicable transport charges for mandi purchases.
+- Check that every source row is accounted for as loaded, corrected, or set aside with a recorded reason.
+- Validate daily Mandi price records and track missing dates separately for Indore and Dewas.
+- Verify that farmer names and mobile numbers are excluded from analytical outputs.
 
 ### Detailed Data Validation Rules
 

@@ -35,6 +35,31 @@ Input Files
 - Farmer Payment Days Analysis.
 - Deduction Validation Report.
 - Missing Market Dates Report.
+
+Gate vs Mandi Comparison
+
+- Compare plant gate purchases with mandi purchases on a consistent per-quintal basis.
+- Include the applicable mandi fee of 1.5%, transport charges, and agent commission of Rs 15 per quintal in mandi landed cost.
+- Use Rs 40 per quintal transport for Indore and Rs 60 per quintal for Dewas.
+- Include the applicable moisture and foreign matter quality basis in the comparison.
+- Use 14% moisture as instructed by the client and flag affected purchase rows.
+- Show yellow soybean and black soybean separately. Do not compare black soybean with yellow soybean mandi prices.
+- Present the final comparison using landed cost, with all applicable charges clearly identified.
+
+Black Soybean Analysis
+
+- Analyse black soybean purchases separately from yellow soybean purchases.
+- Do not compare black soybean prices with yellow soybean mandi prices.
+- Keep black soybean records separate in analytical outputs and reports.
+
+Landed Cost Calculation
+
+- For mandi purchases, include the purchase price, mandi fee of 1.5%, applicable transport charges, and agent commission.
+- Apply transport charges of Rs 40 per quintal for Indore mandi purchases and Rs 60 per quintal for Dewas mandi purchases.
+- Include agent commission of Rs 15 per quintal, as confirmed by the client.
+- Calculate landed cost on a consistent per-quintal basis.
+- Keep gate purchases and mandi purchases clearly identified for comparison.
+- Include the applicable quality basis in the gate-versus-mandi comparison.
 Data Processing
 
 - Load all twelve monthly purchase files.
@@ -107,10 +132,14 @@ Proposed tables:
    - Includes source details and missing-date information.
 ### Standard Quality Benchmarks
 
-- Standard Moisture: 10%.
-- Standard Foreign Matter: 2%.
-- Use these benchmarks for quality-adjusted price calculations.
-- Records marked as "wet" with 14% moisture must be flagged separately, based on client confirmation.     
+Standard Quality and Moisture Rules
+
+- Use 14% moisture as the basis for moisture-related analysis, as confirmed by the client.
+- Flag all purchase rows where the moisture value is 14% or where the record is marked as "wet", as applicable.
+- Keep Foreign Matter values recorded separately and validate them against the 2% benchmark specified in the BRD.
+- Do not silently modify original moisture or foreign matter values.
+- Record the treatment of affected rows in the data quality report.
+- The earlier 10% standard-quality benchmark requires clarification before applying any quality-adjustment calculation.     
 4. Business Measures
 
 - Total Purchase Quantity.
@@ -189,6 +218,10 @@ Proposed tables:
 4. Include agent commission of ₹15 per quintal.
 | Standard Quality Benchmark | Moisture: 10%, Foreign Matter: 2% | Confirmed in BRD |
 | Mandi Price Comparison | Use same-day Indore mandi modal price for comparison. Dewas market prices should also be recorded for market-level analysis. | Indore comparison confirmed by client; Dewas comparison basis to be verified |
+| Gate vs Mandi Comparison | Compare on a landed-cost basis, including applicable fees, transport, agent commission and quality basis. | Confirmed by client |
+| Moisture Basis | Use 14% moisture as instructed by the client and flag affected rows. | Confirmed by client |
+| Black Soybean | Analyse black soybean separately; do not compare it with yellow soybean prices. | Confirmed by client |
+| Agent Commission | Include Rs 15 per quintal in mandi landed cost. | Confirmed by client |
 ### Pending Decisions
 
 1. Payment Date and Days to Pay calculation.
@@ -197,6 +230,9 @@ Proposed tables:
 4. MSP Comparison Rules.
 5. Missing and Invalid Data Handling.
 All assumptions and pending business decisions will be documented.
+- Clarify how the earlier 10% standard moisture benchmark in the BRD should be reconciled with the client's instruction to use 14% moisture as the basis.
+- Confirm how the 2% foreign matter benchmark should be applied in quality-adjusted price calculations.
+- Record any additional assumptions made on undecided requirements and seek client confirmation.
 
 Each assumption will include:
 

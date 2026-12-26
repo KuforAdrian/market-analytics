@@ -57,7 +57,34 @@ Proposed tables:
 3. Quality_Adjustments
 4. Market_Comparison
 5. Decision_Log
+### BRD Required Clean Tables
 
+1. Purchases
+   - Cleaned purchase transaction records.
+   - Includes purchase date, transaction type, variety, quantity, rate and buy point.
+
+2. Farmers
+   - Farmer identification using codes only.
+   - Farmer names and phone numbers must not appear in analytical outputs.
+
+3. Agents
+   - Agent identification using codes only.
+
+4. Buy_Points
+   - Plant Gate, Indore Mandi and Dewas Mandi purchase locations.
+
+5. Calendar
+   - Date-based calendar for daily, weekly and monthly analysis.
+
+6. Daily_Public_Prices
+   - Daily soybean modal prices and arrivals for Indore and Dewas.
+   - Includes source details and missing-date information.
+### Standard Quality Benchmarks
+
+- Standard Moisture: 10%.
+- Standard Foreign Matter: 2%.
+- Use these benchmarks for quality-adjusted price calculations.
+- Records marked as "wet" with 14% moisture must be flagged separately, based on client confirmation.     
 4. Business Measures
 
 - Total Purchase Quantity.

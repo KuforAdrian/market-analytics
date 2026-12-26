@@ -108,7 +108,20 @@ Proposed tables:
     Ensure farmer personal information is protected in analytical outputs.
 
 7. Decision Log
+### Confirmed Decisions
 
+1. Use the same-day Indore Mandi modal price.
+2. Treat 14% moisture as the wet threshold and flag affected records.
+3. Analyse Black Soybean separately.
+4. Include agent commission of ₹15 per quintal.
+
+### Pending Decisions
+
+1. Payment Date and Days to Pay calculation.
+2. Mandi Fees and Transportation calculation basis.
+3. Standard Quality Adjustment Formula.
+4. MSP Comparison Rules.
+5. Missing and Invalid Data Handling.
 All assumptions and pending business decisions will be documented.
 
 Each assumption will include:

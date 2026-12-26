@@ -53,10 +53,30 @@ Output
 Proposed tables:
 
 1. Purchase_Transactions
-2. Mandi_Prices
-3. Quality_Adjustments
-4. Market_Comparison
-5. Decision_Log
+### Purchase_Transactions - Source Columns
+
+- TXN_NO
+- TXN_DATE
+- TYPE
+- PARTY_CODE
+- PARTY_NAME
+- MOBILE
+- VILLAGE
+- VARIETY
+- GRADE
+- QTY
+- UNIT
+- RATE
+- AMOUNT
+- MARKET
+- PAY_DATE
+- REMARKS
+- MOISTURE
+- FOREIGN_MATTER
+3. Mandi_Prices
+4. Quality_Adjustments
+5. Market_Comparison
+6. Decision_Log
 ### BRD Required Clean Tables
 
 1. Purchases

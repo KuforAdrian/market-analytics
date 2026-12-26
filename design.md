@@ -195,6 +195,50 @@ Each assumption will include:
 Pending decisions will be shared with the client for approval before final implementation.
 
 8. Approval
+Daily_Public_Prices – Data Design
+
+Purpose
+
+To store daily soybean wholesale prices and arrivals for Indore and Dewas markets from Agmarknet.
+
+Required Fields
+
+Field Name| Description
+Date| Date of the market report
+Market| Indore or Dewas
+Commodity| Soybean
+Variety| Reported soybean variety
+Minimum_Price| Minimum price
+Maximum_Price| Maximum price
+Modal_Price| Modal market price
+Arrivals| Daily quantity of arrivals
+Arrivals_Unit| Original arrivals unit (tonnes or quintals)
+Price_Unit| Standard price unit: INR per quintal
+Source_Name| Name of the data source
+Download_Date| Date when the file was downloaded
+Source_File| Original downloaded file name
+
+Data Validation Rules
+
+- Prices must be positive values.
+- Minimum price must not exceed modal price.
+- Modal price must not exceed maximum price.
+- Price values must be standardized to INR per quintal.
+- Arrivals must have a clearly recorded unit.
+- Duplicate records for the same market, date and variety must be checked.
+- Missing market dates must be recorded separately and must not be silently filled.
+
+Source and Download Tracking
+
+- Use one main source for the full period.
+- Use other sources only to fill gaps or verify data.
+- Keep original downloaded files unchanged.
+- Record source name, download date and market name mapping.
+- Download large datasets month-wise or quarter-wise.
+
+Important Note
+
+The fields above represent the proposed standardized table structure. Actual source column names must be verified from the downloaded Agmarknet files before implementation.
 
 This document describes the proposed data flow, tables, business measures and validation checks for the HarvestIQ Market Analytics project.
 

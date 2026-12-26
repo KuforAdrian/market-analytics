@@ -255,6 +255,14 @@ Purpose
 
 To store daily soybean wholesale prices and arrivals for Indore and Dewas markets from Agmarknet.
 
+### Client Submission Record
+
+- Document: design.md
+- Submitted to: Ritika Jain
+- Submission Date: 26 December 2026
+- Approval Status: First Slice Approved
+- Approval Basis: Client approved based on the submitted summary.
+
 Required Fields
 
 Field Name| Description

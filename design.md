@@ -153,7 +153,6 @@ Standard Quality and Moisture Rules
 
 - Use 14% moisture as the only moisture basis for this project, as confirmed by the client.
 - Flag all purchase rows where moisture is above 14%
-- Do not use the earlier 10% moisture benchmark in any calculation, comparison, or analysis.
 - Preserve the original moisture values in the source data.
 - Record all flagged rows in the data quality report.
 - Apply the same 14% moisture basis consistently to both plant gate and mandi purchase comparisons.
@@ -190,7 +189,6 @@ Standard Quality and Moisture Rules
 - Validate Mandi price matching.
 - Flag records with missing or estimated quality values.
 - Validate quantity conversion into quintals (1 bag = 60 kg).
-- Validate moisture and foreign matter values against standard quality benchmarks (10% moisture and 2% foreign matter).
 - Verify mandi fee (1.5%) and applicable transport charges for mandi purchases.
 - Check that every source row is accounted for as loaded, corrected, or set aside with a recorded reason.
 - Validate daily Mandi price records and track missing dates separately for Indore and Dewas.

@@ -1,0 +1,24 @@
+﻿CHECK_NAME,COLUMN_NAME,STATUS,RECORD_COUNT,DETAILS
+SOURCE_FILE_VALIDITY,SOURCE_FILE,PASS,0,All expected source files are represented.
+SOURCE_ROW_VALIDITY,SOURCE_ROW,PASS,0,Source-row references are valid and unique within each file.
+TRANSACTION_NUMBER_COMPLETENESS,TXN_NO,PASS,0,All records have transaction numbers.
+TRANSACTION_TYPE_COMPLETENESS,TYPE,PASS,0,All transaction types are populated.
+TRANSACTION_TYPE_CLASSIFICATION,TYPE,REVIEW,112,"112 records have the generic transaction type 'Sale'. The client cannot confirm their purpose. Do not assume they are soybean sales or internal transfers. Preserve the original TYPE values, retain the records, and leave them unclassified until further clarification is received. Other unmapped transaction types: 0."
+TRANSACTION_DATE_VALIDITY,TXN_DATE,PASS,0,All transaction dates are parseable.
+PURCHASE_PARTY_CODE_COMPLETENESS,PARTY_CODE,REVIEW,149,149 purchase records have missing party codes. Client confirmed that no farmer master list was provided and its existence cannot be assumed. Retain these records with their original PARTY_CODE status. Do not generate or infer replacement codes.
+VARIETY_COMPLETENESS,VARIETY,PASS,0,Purchase records with missing VARIETY values.
+GRADE_COMPLETENESS,GRADE,PASS,0,Purchase records with missing GRADE values.
+PURCHASE_QUANTITY_VALIDITY,QTY,PASS,0,Purchase quantities must be numeric and greater than zero.
+PURCHASE_UNIT_VALIDITY,UNIT,PASS,0,"Purchase units must be Qtl, Bag or Kg."
+PURCHASE_RATE_VALIDITY,RATE,PASS,0,Purchase rates must be numeric and greater than zero.
+PURCHASE_AMOUNT_VALIDITY,AMOUNT,PASS,0,Purchase amounts must be numeric and greater than zero.
+PURCHASE_MARKET_COMPLETENESS,MARKET,REVIEW,957,Purchase records with missing market values require review.
+PURCHASE_MARKET_CLASSIFICATION,MARKET,PASS,0,"Direct, Indore, Export and Own plant require approved classification."
+PURCHASE_PAYMENT_DATE_COMPLETENESS,PAY_DATE,REVIEW,321,Purchase records with missing or unparseable payment dates.
+PAYMENT_DATE_ORDER,PAY_DATE,REVIEW,46,Payment dates earlier than purchase dates require investigation.
+PURCHASE_MOISTURE_COMPLETENESS,MOISTURE,REVIEW,507,Purchase records with missing moisture values.
+PURCHASE_MOISTURE_TEXT_VALUES,MOISTURE,REVIEW,495,Non-numeric values require review; wet is assigned 14% under the client-approved assumption.
+PURCHASE_MOISTURE_ABOVE_14,MOISTURE,PASS,0,Purchase records above the approved 14% moisture basis must be flagged.
+PURCHASE_FOREIGN_MATTER_COMPLETENESS,FOREIGN_MATTER,REVIEW,539,Purchase records with missing foreign-matter values.
+PURCHASE_FOREIGN_MATTER_TEXT_VALUES,FOREIGN_MATTER,REVIEW,572,Non-numeric foreign-matter values require investigation.
+REMARKS_COMPLETENESS,REMARKS,PASS,1799,Remarks are optional; missing values are recorded for information.

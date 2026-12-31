@@ -1,0 +1,202 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,MOISTURE,FOREIGN_MATTER
+MS11631,26/03/26,Kharidi,F1325,Shivnarayan Mukati,9553158272,Depalpur,Soyabean,A,30,Qtl,4680,140326,Indore mandi,30-Mar-26,,,
+MS11647,19/03/26,Purchase,F1253,Ramesh Panwar,9507438817,Gautampura,SOYA,A,24,Qtl,4000,95949,Indore mandi,,moisture,14,2%
+MS11566,30-03-2026,Kharidi,F1376,Kamla Solanki,9929708815,Depalpur,Black,Kachra,45,Qtl,3920,176467,Plant gate,2026-04-09,,10,2
+MS11597,29-03-2026,Kharidi,F1287,Rajendra Dangi,9789600505,Sanwer,Soyabean,Damaged,9000,Kg,3900,351195,Plant gate,2026-03-29,dagi,9.5,0.5
+MS11667,27/03/26,Oil Sale,E2,Refined oil (own brand),,,Black,Good,72,Qtl,4360,313611,Direct,27-03-2026,,,
+MS11642,05-03-2026,PUR,F1062,Mukesh Patel,,Gautampura,Kali soya,FAQ,20,Bag,4700,56396,,08-03-2026,moisture,12,high
+MS11648,2026-03-06,PUR,F1111,Bherulal Rajput,9297937569,Betma,Kali soya,Good,60,Qtl,4380,262607,Indore mandi,20-03-2026,dagi,14,high
+MS11540,18-03-2026,Kharidi,F1141,Kamla Rajput,9932174041,Mhow,Soybean Yellow,Damaged,30,Qtl,3630,108899,,22-Mar-26,kachra,11,2
+MS11505,28-03-2026,Kharidi,,Narayan Dangi,,Pithampur,Black,FAQ,24,Qtl,3960,95024,Dewas mandi,,rain,wet,
+MS11659,2026-03-31,Sale,F2,Refined oil (own brand),,,Black,Good,720,Qtl,4050,2913151,Indore,10-04-2026,moisture,,
+MS11484,01-03-2026,Kharidi,F1094,Bhagwan Dangi,9215691007,Dewas,SOYA,Good,18,Qtl,4750,85467,Plant gate,05-03-2026,,11,3
+MS11584,2026-03-02,Purchase,F1022,Shivnarayan Mukati,,Pithampur,Yellow,Kachra,60,Qtl,37.1,222580,,05/03/26,kachra,13%,high
+MS11517,2026-03-29,Kharidi,F1054,Bhagwan Yadav,9235574201,Gautampura,Kali soya,A,45,Qtl,4240,190752,,02-04-2026,kachra,,1
+MS11587,2026-03-07,PUR,F1253,Ramesh Panwar,9507438817,Gautampura,Kali soya,Kachra,3000,Kg,3540,106318,Indore mandi,09/03/26,,9.5,2%
+MS11495,04-03-2026,Kharidi,F1271,Bhagwan Panwar,9170785734,Gautampura,Kali soya,Good,24,Qtl,4010,96291,Dewas mandi,05/03/26,rain,10,
+MS11589,2026-03-15,Purchase,F1203,Laxmi Rajput,9440641552,Shajapur,Black,A,600,Kg,45.87,27524,Indore mandi,17-03-2026,kachra,,1
+MS11478,2026-03-10,Purchase,F1207,Santosh Yadav,9166151483,Sanwer,Kali soya,Below FAQ,45,Qtl,3720,167176,Indore mandi,17-03-2026,dagi,11,2%
+MS11489,29-03-2026,Purchase,F1309,Mukesh Rajput,9594622373,Sanwer,Soyabean,FAQ,90,Qtl,4460,401128,Plant gate,12-04-2026,rain,14,0.5
+MS11645,31/03/26,Kharidi,F1033,Santosh Rajput,9531012372,Pithampur,Black,A,45,Qtl,4790,215396,,03-04-2026,kachra,12,high
+MS11621,31-Mar-26,Kharidi,F1401,Rajendra Malviya,9619979121,Gautampura,Black,B,75,Bag,3670,165016,,4-Apr-26,,14,
+MS11673,14-03-2026,Meal Sale,E1,Poultry feed Namakkal,,,Kali soya,Below FAQ,540,Qtl,4200,2267959,Export,15-03-2026,moisture,,
+MS11515,11-Mar-26,PUR,F1226,Bherulal Rajput,9137246905,Gautampura,Black,FAQ,6,Qtl,39.76,23858,,15/03/26,,10,2%
+MS11612,2026-03-04,Purchase,F1080,Bhagwan Choudhary,,Mhow,Black,B,24,Qtl,3820,91568,Plant gate,18-03-2026,,14,high
+MS11545,29-03-2026,Kharidi,F1035,Narayan Mukati,9497952415,Hatod,Black,Kachra,60,Qtl,37.43,224557,Dewas mandi,2026-04-05,,11,2
+MS11511,05-03-2026,Kharidi,F1120,Santosh Dangi,,Mhow,Kali soya,Kachra,1200,Kg,3650,43850,Plant gate,8-Mar-26,kachra,13%,high
+MS11579,05-03-2026,Kharidi,F1018,Laxmi Panwar,9131879559,Sanwer,Yellow,A,3000,Kg,4090,122666,Dewas mandi,08-03-2026,rain,9.5,
+MS11518,9-Mar-26,Purchase,F1083,Laxmi Choudhary,9977082550,Depalpur,Black,FAQ,600,Kg,4070,24429,Indore mandi,,,13%,2%
+MS11556,18-Mar-26,Kharidi,F1273,Gopal Mukati,9698434918,Gautampura,Kali soya,FAQ,6,Qtl,44.71,26824,Dewas mandi,19-03-2026,,11,0.5
+MS11539,17-03-2026,PUR,F1381,Kailash Rajput,9385580122,Depalpur,Soybean Yellow,Damaged,9000,Kg,3650,328584,Indore mandi,,,12,3
+MS11654,2026-03-29,Kharidi,F1068,Mohan Choudhary,9926852164,Depalpur,Black,Good,18,Qtl,47.12,84819,Dewas mandi,2026-04-01,,14,1
+MS11526,2026-03-14,PUR,F1223,Kailash Patel,9571331269,Sanwer,Black,Good,18,Qtl,4210,75765,Plant gate,15/03/26,rain,11,2
+MS11669,01/03/26,Sale,F2,Refined oil (own brand),,,Kali soya,FAQ,144,Qtl,4770,687333,Export,02/03/26,,,
+MS11599,04/03/26,Kharidi,F1241,Kamla Yadav,9737134606,Gautampura,Soybean Yellow,Good,45,Qtl,46.41,208846,Plant gate,2026-03-04,,11,high
+MS11572,23-03-2026,Purchase,F1217,Laxmi Choudhary,9394632018,Gautampura,Kali soya,Below FAQ,30,Qtl,4110,12317,Plant gate,2026-03-30,dagi,9.5,high
+MS11600,29-Mar-26,Kharidi,F1046,Narayan Patel,9218728636,Gautampura,Yellow,B,6,Qtl,41.91,25148,Dewas mandi,1-Apr-26,moisture,13%,high
+MS11614,28/03/26,PUR,,Mohan Choudhary,9425143167,Hatod,Yellow,Good,12,Qtl,4770,57277,Plant gate,11-Apr-26,rain,12,
+MS11593,21-03-2026,Purchase,F1348,Mukesh Patidar,9387638460,Badnagar,Black,Good,24,Qtl,42.11,101062,,22-03-2026,kachra,,2
+MS11514,10-Mar-26,PUR,F1395,Rajendra Patidar,9131743806,Dewas,Black,A,20,Bag,40.67,48804,Dewas mandi,24-03-2026,rain,12,high
+MS11500,09-03-2026,Kharidi,F1029,Gopal Solanki,9642059194,Gautampura,SOYA,FAQ,150,Bag,3980,357941,,12-03-2026,,9.5,2
+MS11531,2026-03-16,Purchase,F1073,Laxmi Solanki,9592799529,Betma,Kali soya,B,90,Qtl,4240,381255,Dewas mandi,17-03-2026,,,high
+MS11598,2026-03-12,Purchase,F1412,Kamla Solanki,9701096438,Depalpur,JS-9560,A,90,Qtl,4620,415533,,12-03-2026,,9.5,2%
+MS11663,02/03/26,Sale,E1,DOC export,,,Black,Good,7200,Kg,4270,307240,Indore,2026-03-16,kachra,,
+MS11601,24-Mar-26,Purchase,F1245,Mohan Solanki,9447614581,Sanwer,JS-9560,FAQ,10,Bag,3970,23801,Plant gate,,kachra,,high
+MS11582,19-03-2026,Purchase,F1211,Bhagwan Mukati,9504299831,Dewas,SOYA,A,45,Qtl,4540,204482,Indore mandi,19-03-2026,kachra,wet,0.5
+MS11523,9-Mar-26,Kharidi,F1256,Mohan Panwar,9464889028,Ujjain,Kali soya,Kachra,24,Qtl,3670,88001,Dewas mandi,19/03/26,rain,wet,
+MS11573,21-03-2026,Purchase,F1250,Laxmi Patel,9601403609,Betma,Kali soya,A,18,Qtl,4200,75583,Dewas mandi,04/04/26,,10,2
+MS11483,25-03-2026,Purchase,F1267,Mukesh Patidar,,Mhow,Black,Below FAQ,600,Kg,3720,22291,,28-03-2026,kachra,14,
+MS11541,03/03/26,Kharidi,F1364,Gopal Yadav,9628887132,Shajapur,JS-9560,B,60,Qtl,4190,251498,,06-03-2026,,14,2%
+MS11626,08/03/26,PUR,F1140,Gopal Solanki,9173002330,Betma,Yellow,Good,10,Bag,43.58,26150,Dewas mandi,15/03/26,kachra,13%,
+MS11507,14-03-2026,Kharidi,F1330,Kailash Yadav,9417362825,Badnagar,Black,Damaged,6,Qtl,3750,22497,Indore mandi,14/03/26,dagi,9.5,3
+MS11639,20-03-2026,PUR,F1351,Rajendra Panwar,9134070639,Shajapur,Soyabean,Damaged,18,Qtl,3540,63745,,22-03-2026,moisture,wet,high
+MS11591,24-03-2026,PUR,F1321,Mohan Patidar,9996818462,Ujjain,Yellow,Kachra,6,Qtl,40.4,24241,Plant gate,31/03/26,,12,3
+MS11653,06-03-2026,PUR,F1258,Narayan Choudhary,9631708737,Depalpur,Soyabean,Below FAQ,24,Qtl,3910,93729,Plant gate,20-Mar-26,dagi,12,1
+MS11564,24-Mar-26,Kharidi,F1228,Dinesh Solanki,,Ujjain,Yellow,FAQ,60,Qtl,43.27,259611,Dewas mandi,27/03/26,,13%,high
+MS11535,2026-03-01,PUR,F1051,Bhagwan Malviya,9660604319,Ujjain,Kali soya,Kachra,45,Qtl,3600,162171,,2026-03-08,kachra,9.5,high
+MS11502,07-03-2026,PUR,F1098,Dinesh Patel,9603062096,Sanwer,Black,FAQ,90,Qtl,3930,353682,Dewas mandi,17-Mar-26,kachra,14,
+MS11557,04-03-2026,Purchase,F1096,Bhagwan Patel,9653095676,Hatod,Black,Below FAQ,90,Qtl,3830,344872,Dewas mandi,11-03-2026,kachra,13%,3
+MS11651,06/03/26,Kharidi,F1226,Bherulal Rajput,9137246905,Gautampura,Yellow,Good,30,Qtl,45.33,135996,,2026-03-06,,11,3
+MS11646,23-Mar-26,PUR,F1346,Mohan Choudhary,9416005583,Shajapur,JS-9560,B,24,Qtl,3880,93145,Indore mandi,2026-03-23,,14,3
+MS11520,28-03-2026,Kharidi,F1332,Bhagwan Panwar,9586567582,Depalpur,Soybean Yellow,Kachra,30,Qtl,4200,126066,,07/04/26,,10,
+MS11529,10-03-2026,PUR,F1378,Narayan Patidar,,Betma,Soybean Yellow,B,45,Qtl,4200,188888,,12-03-2026,,13%,
+MS11544,2026-03-12,Kharidi,F1288,Shivnarayan Yadav,9377800930,Betma,SOYA,Good,100,Bag,4580,274750,,,,11,2%
+MS11607,12-Mar-26,Kharidi,F1219,Bhagwan Patel,9185666079,Ujjain,Black,Good,90,Qtl,4180,376297,Dewas mandi,,kachra,10,high
+MS11527,02-03-2026,Purchase,F1358,Mukesh Dangi,9151074787,Dewas,Black,B,1200,Kg,4160,49892,Indore mandi,2026-03-16,,9.5,high
+MS11592,2026-03-03,PUR,F1140,Gopal Solanki,9173002330,Betma,Black,A,45,Qtl,4760,213995,Plant gate,2026-03-06,kachra,,high
+MS11532,22-03-2026,Kharidi,F1044,Bherulal Dangi,9811534426,Sanwer,Kali soya,Damaged,50,Bag,35.79,107376,Indore mandi,25-03-2026,,9.5,2
+MS11613,20-03-2026,Purchase,F1407,Gopal Panwar,9957211466,Pithampur,Black,FAQ,60,Qtl,4750,285263,Plant gate,21-Mar-26,,wet,
+MS11578,23-03-2026,Kharidi,F1114,Rajendra Choudhary,,Sanwer,Kali soya,Below FAQ,24,Qtl,4030,96831,Dewas mandi,26-03-2026,dagi,12,high
+MS11631,26/03/26,Kharidi,F1325,Shivnarayan Mukati,9553158272,Depalpur,Soyabean,A,30,Qtl,4680,140326,Indore mandi,30-Mar-26,,,
+MS11536,12/03/26,PUR,F1359,Narayan Rajput,9564130135,Dewas,Black,A,30,Bag,4510,81128,,2026-03-15,,14,high
+MS11595,23-03-2026,PUR,F1380,Ramesh Choudhary,9620766703,Pithampur,Soybean Yellow,A,6,Qtl,4700,28200,,24-03-2026,,11,high
+MS11506,15/03/26,PUR,F1137,Santosh Mukati,9184278953,Mhow,Kali soya,Damaged,100,Bag,3570,214279,Indore mandi,25-03-2026,rain,9.5,
+MS11543,2026-03-29,Purchase,F1077,Gopal Dangi,9198770629,Hatod,Soybean Yellow,Below FAQ,45,Qtl,4140,186102,Plant gate,02/04/26,,9.5,3
+MS11650,15/03/26,Kharidi,F1250,Laxmi Patel,9601403609,Betma,JS-9560,Good,12,Qtl,45.65,54785,Plant gate,22-03-2026,,14,2%
+MS11610,15/03/26,PUR,F1369,Kailash Malviya,9601646329,Dewas,Black,A,12,Qtl,43.77,52525,Indore mandi,12-03-2026,moisture,,1
+MS11487,2026-03-14,Purchase,F1033,Santosh Rajput,,Pithampur,Soybean Yellow,Below FAQ,2400,Kg,3700,8886,Dewas mandi,21-03-2026,moisture,11,high
+MS11550,31/03/26,Kharidi,F1150,Mohan Patidar,9490314663,Hatod,Kali soya,FAQ,60,Qtl,44.06,264388,,2026-04-14,moisture,13%,1
+MS11530,19-03-2026,Purchase,F1409,Bherulal Rajput,9311210486,Gautampura,Kali soya,B,12,Qtl,3690,44310,Plant gate,19-03-2026,moisture,10,3
+MS11549,02/03/26,PUR,F1043,Rajendra Patidar,9172336613,Pithampur,SOYA,Damaged,45,Qtl,41.72,187744,Indore mandi,16/03/26,,14,1
+MS11498,2026-03-18,Kharidi,,Gopal Yadav,9908783029,Ujjain,Black,A,6,Qtl,48.0,28798,Plant gate,20-03-2026,moisture,12,2%
+MS11609,13-03-2026,Kharidi,F1186,Narayan Patidar,9118842247,Gautampura,Kali soya,Good,24,Qtl,4010,96288,Dewas mandi,17-03-2026,,9.5,2
+MS11668,09-03-2026,Oil Sale,F2,DOC export,,,Black,Good,288,Qtl,4500,1296518,Direct,16-Mar-26,dagi,,
+MS11499,08-03-2026,Purchase,F1282,Kailash Patidar,9731668184,Pithampur,Kali soya,Damaged,45,Qtl,3620,162984,Indore mandi,22-03-2026,kachra,11,2%
+MS11637,2026-03-02,Kharidi,F1144,Dinesh Solanki,9475081513,Pithampur,JS-9560,A,6,Qtl,4570,27448,Indore mandi,2026-03-12,,12,1
+MS11625,15-03-2026,Kharidi,F1166,Shivnarayan Yadav,,Shajapur,Kali soya,FAQ,12,Qtl,40.26,48308,Indore mandi,16-Mar-26,dagi,wet,2
+MS11565,2026-03-18,PUR,F1204,Laxmi Yadav,9669264043,Shajapur,Soybean Yellow,Below FAQ,12,Qtl,4240,50833,Plant gate,2026-03-20,kachra,14,1
+MS11662,25/03/26,Sale,E1,Soya meal export (DOC),,,Yellow,B,540,Qtl,3660,1974664,Direct,08/04/26,rain,,
+MS11551,26-03-2026,Kharidi,F1049,Mukesh Patidar,9455203848,Hatod,JS-9560,FAQ,12,Qtl,4510,54101,Plant gate,26-03-2026,moisture,11,
+MS11636,23-03-2026,Kharidi,F1131,Gopal Patidar,9247862768,Betma,Yellow,FAQ,90,Qtl,4110,369590,Dewas mandi,24-03-2026,,10,2
+MS11596,2026-03-16,PUR,F1030,Kamla Malviya,9298790372,Ujjain,Black,FAQ,75,Bag,4500,202696,Dewas mandi,2026-03-20,kachra,14,
+MS11554,19-03-2026,Purchase,F1311,Bherulal Mukati,9405536620,Gautampura,Soyabean,A,12,Qtl,4070,48783,Plant gate,2026-03-19,,12,3
+MS11561,21-03-2026,Kharidi,F1396,Ramesh Patel,9488238773,Pithampur,Kali soya,B,18,Qtl,4110,81319,Plant gate,24/03/26,kachra,13%,2%
+MS11652,21-Mar-26,Kharidi,F1026,Bherulal Malviya,9148147467,Mhow,Kali soya,B,12,Qtl,3980,47803,,31/03/26,rain,10,
+MS11674,26/03/26,Meal Sale,E2,Poultry feed Namakkal,,,Yellow,Damaged,72,Qtl,3780,272366,Own plant,2026-04-09,dagi,,
+MS11665,30/03/26,Sale,F1,Refined oil (own brand),,,JS-9560,Kachra,72,Qtl,4310,310614,Own plant,09/04/26,,,
+MS11633,11-Mar-26,PUR,F1058,Bherulal Choudhary,9256437809,Gautampura,Soyabean,Damaged,90,Qtl,36.38,327411,Plant gate,15-03-2026,dagi,13%,2%
+MS11570,21-03-2026,PUR,F1135,Mukesh Solanki,9644412236,Sanwer,Black,B,2400,Kg,3810,91482,,2026-03-23,,10,
+MS11638,2026-03-18,PUR,F1173,Laxmi Dangi,9368887043,Depalpur,SOYA,A,60,Qtl,4700,282189,Plant gate,19-03-2026,dagi,,
+MS11603,28/03/26,Purchase,,Laxmi Rajput,9384782796,Hatod,Black,FAQ,6,Qtl,4260,25572,,01/04/26,,14,2
+MS11501,10-03-2026,Purchase,F1288,Shivnarayan Yadav,9377800930,Betma,JS-9560,A,60,Qtl,4700,282217,Plant gate,2026-03-13,moisture,wet,2
+MS11629,31/03/26,Purchase,F1266,Mukesh Choudhary,9289031187,Dewas,Black,Below FAQ,24,Qtl,4040,96947,Dewas mandi,2-Apr-26,moisture,13%,1
+MS11503,13-03-2026,Purchase,,Rajendra Patel,9241710467,Dewas,Kali soya,Kachra,12,Qtl,4080,48911,Plant gate,15-03-2026,dagi,10,1
+MS11494,20/03/26,Kharidi,F1307,Laxmi Panwar,9626311837,Badnagar,Kali soya,Good,18,Qtl,4530,81593,,23-03-2026,rain,13%,1
+MS11577,25-03-2026,Purchase,F1251,Shivnarayan Dangi,9584406486,Sanwer,Soyabean,FAQ,10,Bag,43.36,26016,Dewas mandi,2026-03-28,,14,0.5
+MS11666,27/03/26,Sale,,Refined oil (own brand),,,Soyabean,A,72,Qtl,4540,326827,Own plant,3-Apr-26,rain,,
+MS11547,24-03-2026,Kharidi,F1217,Laxmi Choudhary,9394632018,Gautampura,Soybean Yellow,Kachra,75,Bag,3960,178053,,07-04-2026,dagi,,0.5
+MS11552,17-Mar-26,Kharidi,F1072,Dinesh Mukati,9516460152,Mhow,Soybean Yellow,A,30,Qtl,47.1,141303,Dewas mandi,24-Mar-26,,14,
+MS11504,22/03/26,Kharidi,F1278,Rajendra Dangi,9343626722,Sanwer,JS-9560,FAQ,6,Qtl,4360,26159,Dewas mandi,2026-03-25,dagi,12,high
+MS11508,14-03-2026,PUR,F1108,Santosh Mukati,9511369177,Ujjain,Black,FAQ,24,Qtl,4060,97385,Dewas mandi,15-Mar-26,moisture,9.5,high
+MS11559,20-03-2026,PUR,F1103,Bherulal Patel,9815959162,Hatod,SOYA,Kachra,10,Bag,39.88,23927,Indore mandi,20-Mar-26,dagi,12,0.5
+MS11521,19/03/26,Kharidi,F1099,Bhagwan Yadav,9788994943,Ujjain,Soybean Yellow,Kachra,45,Qtl,4160,187081,,26-03-2026,,9.5,high
+MS11632,2026-03-25,Kharidi,F1227,Bhagwan Patel,9538436704,Depalpur,Soyabean,Good,45,Qtl,43.57,19607,Plant gate,27-03-2026,,wet,2%
+MS11661,22-Mar-26,Meal Sale,E1,Meal - Bangladesh,,,Black,Damaged,720,Qtl,3660,2638700,Direct,24/03/26,,,
+MS11675,29-Mar-26,Oil Sale,E1,Refined oil (own brand),,,JS-9560,A,288,Qtl,4510,1298295,Export,12/04/26,rain,,
+MS11578,23-03-2026,Kharidi,F1114,Rajendra Choudhary,,Sanwer,Kali soya,Below FAQ,24,Qtl,4030,96831,Dewas mandi,26-03-2026,dagi,12,high
+MS11513,2026-03-12,Kharidi,F1067,Mohan Solanki,9659733722,Ujjain,SOYA,A,50,Bag,4750,142615,Indore mandi,2026-03-22,dagi,12,2%
+MS11537,07/03/26,Purchase,F1003,Gopal Malviya,9448812633,Dewas,Kali soya,A,30,Qtl,4650,139446,Dewas mandi,2026-03-09,rain,wet,2%
+MS11640,11-Mar-26,PUR,F1394,Rajendra Panwar,9296765421,Hatod,Black,A,100,Bag,4780,286707,Plant gate,25/03/26,moisture,10,2%
+MS11616,24-03-2026,PUR,F1403,Bherulal Malviya,9430655977,Pithampur,SOYA,Good,40,Bag,4150,99654,Indore mandi,7-Apr-26,,10,high
+MS11634,13-03-2026,Kharidi,F1098,Dinesh Patel,9603062096,Sanwer,Yellow,A,9000,Kg,4690,421767,Indore mandi,27-Mar-26,moisture,14,high
+MS11581,13-Mar-26,PUR,F1006,Mohan Patel,9769257476,Sanwer,Black,Damaged,2400,Kg,3620,86785,Indore mandi,16-03-2026,,11,2
+MS11635,30-Mar-26,PUR,F1302,Bhagwan Patidar,9171682243,Betma,SOYA,Below FAQ,10,Bag,3790,22750,Plant gate,03-04-2026,moisture,11,
+MS11641,14/03/26,Purchase,F1179,Bhagwan Patel,,Hatod,Black,FAQ,30,Bag,4130,74265,Dewas mandi,2026-03-18,,11,high
+MS11512,2026-03-21,PUR,F1408,Gopal Choudhary,9375666131,Betma,Soybean Yellow,Below FAQ,6,Qtl,3640,21820,,2026-03-21,dagi,13%,
+MS11548,14-03-2026,Kharidi,F1116,Narayan Mukati,9410987769,Gautampura,JS-9560,Damaged,60,Qtl,3680,220714,Dewas mandi,2026-03-14,moisture,13%,
+MS11624,17-03-2026,PUR,F1302,Bhagwan Patidar,9171682243,Betma,Kali soya,Kachra,6,Qtl,3920,23513,,24-03-2026,moisture,13%,
+MS11493,2026-03-27,Kharidi,,Mohan Solanki,9819654454,Dewas,Black,A,6,Qtl,4340,26070,Dewas mandi,2026-03-31,moisture,10,
+MS11490,2-Mar-26,Purchase,F1075,Mohan Solanki,9971382611,Mhow,Kali soya,B,6,Qtl,4200,25216,Indore mandi,2026-03-12,,14,1
+MS11497,20-03-2026,PUR,F1343,Bhagwan Panwar,9262276271,Sanwer,Black,B,45,Qtl,3850,173167,,21-03-2026,kachra,9.5,high
+MS11488,01-03-2026,PUR,,Bherulal Malviya,9430655977,Pithampur,Soybean Yellow,A,90,Qtl,4780,430121,Plant gate,2026-03-05,kachra,,1
+MS11568,27/03/26,PUR,F1104,Rajendra Patidar,9742863048,Hatod,Soybean Yellow,A,30,Qtl,4030,120907,Dewas mandi,30-03-2026,rain,9.5,2
+MS11555,18-Mar-26,PUR,F1031,Santosh Rajput,9268368279,Mhow,Kali soya,Kachra,18,Qtl,3600,64827,Indore mandi,,,10,2%
+MS11576,07-03-2026,Kharidi,F1407,Gopal Panwar,9957211466,Pithampur,Black,Below FAQ,30,Qtl,4120,123545,Plant gate,10/03/26,rain,11,2
+MS11574,2026-03-09,Kharidi,F1244,Narayan Choudhary,9870710492,Pithampur,Yellow,Below FAQ,6,Qtl,3900,23387,Indore mandi,12-Mar-26,,,high
+MS11644,2026-03-24,PUR,F1265,Shivnarayan Dangi,9663808265,Sanwer,Black,Good,60,Qtl,46.15,276913,,26-03-2026,kachra,9.5,3
+MS11608,27/03/26,Purchase,F1370,Kailash Panwar,9389604051,Ujjain,Black,FAQ,40,Bag,4550,109101,Plant gate,10-Apr-26,kachra,12,2
+MS11643,25-03-2026,Kharidi,F1005,Shivnarayan Panwar,9729321548,Ujjain,Black,Good,60,Qtl,4620,277217,Plant gate,1-Apr-26,dagi,11,
+MS11594,05/03/26,Kharidi,F1133,Bhagwan Patel,,Mhow,Black,Below FAQ,90,Qtl,41.3,371657,Dewas mandi,06/03/26,kachra,,2%
+MS11656,12-03-2026,PUR,F1184,Bherulal Yadav,9693487891,Dewas,Kali soya,Damaged,60,Qtl,38.26,229583,Indore mandi,2026-03-12,,13%,0.5
+MS11538,22/03/26,Purchase,F1283,Laxmi Yadav,9856333031,Hatod,SOYA,Kachra,100,Bag,3810,228649,Indore mandi,2026-04-01,dagi,,
+MS11528,21-Mar-26,Kharidi,F1045,Gopal Patidar,,Mhow,Black,Kachra,90,Qtl,36.7,330291,Plant gate,22-03-2026,rain,10,
+MS11630,16-Mar-26,Kharidi,,Kamla Patidar,9182890990,Hatod,SOYA,Good,12,Qtl,40.77,48923,Plant gate,2026-03-19,kachra,12,2%
+MS11492,28-03-2026,Kharidi,F1166,Shivnarayan Yadav,9967547152,Shajapur,Black,Below FAQ,24,Qtl,36.17,86815,Dewas mandi,30-03-2026,,12,3
+MS11546,16/03/26,Kharidi,F1275,Laxmi Yadav,,Hatod,Black,FAQ,24,Qtl,4690,112655,Indore mandi,23-Mar-26,,12,2
+MS11615,19-Mar-26,PUR,F1313,Mukesh Malviya,9785545752,Shajapur,Black,Kachra,24,Qtl,3610,86548,Indore mandi,23-03-2026,,13%,high
+MS11562,16-03-2026,PUR,F1144,Dinesh Solanki,9475081513,Pithampur,Yellow,Kachra,150,Bag,4070,366486,,16-Mar-26,,10,1
+MS11602,3-Mar-26,Purchase,F1138,Santosh Patidar,,Shajapur,Yellow,Good,12,Qtl,4160,49917,Dewas mandi,2026-03-17,dagi,12,1
+MS11480,2026-03-24,Purchase,F1391,Ramesh Malviya,9830879721,Dewas,Black,Below FAQ,90,Qtl,38.02,342182,,24/03/26,rain,10,3
+MS11534,16-03-2026,PUR,F1399,Bherulal Panwar,,Shajapur,Yellow,FAQ,60,Qtl,3960,237397,Indore mandi,,rain,11,2%
+MS11672,02-03-2026,Oil Sale,F1,Meal - Bangladesh,,,Black,Below FAQ,1800,Bag,3760,4059285,Indore,16-03-2026,,,
+MS11590,2026-03-21,Kharidi,F1243,Kailash Rajput,,Hatod,Black,B,24,Qtl,36.42,87397,Plant gate,2026-03-28,rain,9.5,2
+MS11575,09-03-2026,Kharidi,F1304,Gopal Patidar,9419658009,Mhow,SOYA,A,45,Qtl,42.44,190989,,19/03/26,dagi,9.5,high
+MS11553,18/03/26,Kharidi,F1118,Rajendra Solanki,9515428667,Depalpur,Soyabean,B,60,Qtl,4080,245010,Indore mandi,18-03-2026,,11,2%
+MS11510,29/03/26,PUR,F1165,Bhagwan Dangi,9486275666,Pithampur,Kali soya,FAQ,6,Qtl,4430,26600,,05-04-2026,,,1
+MS11525,2026-03-30,Purchase,F1101,Dinesh Panwar,9523077025,Shajapur,SOYA,Kachra,24,Qtl,3540,85064,,09/04/26,,13%,3
+MS11586,31-03-2026,Kharidi,F1093,Ramesh Solanki,9422259774,Pithampur,Soyabean,FAQ,90,Qtl,4520,407128,Dewas mandi,07-04-2026,,14,high
+MS11509,26-03-2026,Purchase,,Dinesh Mukati,9524060798,Dewas,SOYA,Below FAQ,150,Bag,3970,356954,Plant gate,26-03-2026,,,1
+MS11560,25/03/26,PUR,F1379,Narayan Choudhary,,Pithampur,Black,Damaged,75,Bag,3790,170352,Dewas mandi,4-Apr-26,,wet,0.5
+MS11657,23-03-2026,Kharidi,F1149,Santosh Patidar,9959959946,Shajapur,Yellow,A,90,Qtl,41.69,375200,Indore mandi,30-Mar-26,,12,2
+MS11519,08-03-2026,PUR,F1322,Kailash Panwar,,Gautampura,Kali soya,B,30,Qtl,4260,127661,Dewas mandi,11-03-2026,,13%,1
+MS11617,07-03-2026,Purchase,F1246,Dinesh Panwar,,Sanwer,Kali soya,Below FAQ,9000,Kg,3830,345074,Dewas mandi,10-03-2026,,wet,high
+MS11491,18-Mar-26,Kharidi,F1278,Rajendra Dangi,9343626722,Sanwer,Kali soya,A,10,Bag,4800,28787,Dewas mandi,2026-03-28,moisture,10,2%
+MS11649,2026-03-15,Purchase,F1400,Rajendra Dangi,9140807806,Shajapur,Black,Damaged,20,Bag,3610,43323,Plant gate,15-03-2026,dagi,13%,high
+MS11542,03/03/26,PUR,F1322,Kailash Panwar,9379761406,Gautampura,Black,Below FAQ,150,Bag,4110,369898,,2026-03-03,moisture,10,
+MS11670,19/03/26,Oil Sale,E2,Soya meal export (DOC),,,Black,Good,360,Bag,4320,932204,Direct,2026-03-23,,,
+MS11618,03-03-2026,PUR,F1028,Santosh Choudhary,9341948876,Betma,Soybean Yellow,Damaged,60,Qtl,4010,240788,,13-Mar-26,,14,2%
+MS11604,17-Mar-26,Purchase,F1279,Shivnarayan Panwar,9122161199,Hatod,Black,B,20,Bag,3990,47855,Plant gate,31-03-2026,kachra,,2%
+MS11658,12-03-2026,PUR,F1120,Santosh Dangi,9640464643,Mhow,SOYA,FAQ,10,Bag,4260,25565,,16-03-2026,,12,0.5
+MS11482,25/03/26,Purchase,F1252,Gopal Malviya,9818370908,Mhow,Soyabean,Good,12,Qtl,4560,54678,Dewas mandi,2026-03-25,kachra,13%,0.5
+MS11620,04-03-2026,PUR,F1359,Narayan Rajput,9564130135,Dewas,Yellow,Below FAQ,30,Qtl,3870,116152,Dewas mandi,2026-03-08,,9.5,
+MS11588,2026-03-03,Purchase,F1040,Mohan Malviya,9471669571,Pithampur,Soyabean,FAQ,30,Qtl,4430,132859,Dewas mandi,13-03-2026,,9.5,3
+MS11567,29-Mar-26,Kharidi,F1049,Mukesh Patidar,9455203848,Hatod,Soybean Yellow,Good,40,Bag,4690,112660,Plant gate,29-03-2026,rain,12,3
+MS11518,9-Mar-26,Purchase,F1083,Laxmi Choudhary,9977082550,Depalpur,Black,FAQ,600,Kg,4070,24429,Indore mandi,,,13%,2%
+MS11622,05-03-2026,PUR,F1194,Narayan Choudhary,9252041449,Pithampur,Yellow,Good,40,Bag,4570,109691,Plant gate,15/03/26,dagi,wet,high
+MS11479,28-03-2026,PUR,F1396,Ramesh Patel,9488238773,Pithampur,Kali soya,Good,18,Qtl,4660,83843,Plant gate,31-03-2026,,,2
+MS11605,31-03-2026,PUR,F1008,Bhagwan Dangi,9489711013,Pithampur,Kali soya,A,24,Qtl,4380,105143,Plant gate,01-04-2026,rain,9.5,high
+MS11522,16-03-2026,Kharidi,F1175,Bherulal Rajput,,Ujjain,SOYA,Kachra,6000,Kg,3890,233222,,2026-03-16,dagi,10,high
+MS11623,2026-03-07,Kharidi,F1127,Ramesh Dangi,9800481386,Ujjain,Black,Below FAQ,24,Qtl,3890,93310,Indore mandi,14-03-2026,moisture,13%,2
+MS11571,2026-03-03,Purchase,F1372,Kailash Solanki,9419057590,Depalpur,JS-9560,Kachra,90,Qtl,39.78,358024,,,dagi,,1
+MS11583,2026-03-19,Purchase,F1373,Santosh Malviya,9418373660,Depalpur,Yellow,Good,18,Qtl,4710,84780,,21-03-2026,,9.5,
+MS11664,2026-03-22,Oil Sale,,Poultry feed Namakkal,,,JS-9560,Good,1080,Qtl,43.31,4678005,Own plant,22/03/26,kachra,,
+MS11496,12-03-2026,Purchase,F1041,Mukesh Patel,9374741871,Depalpur,Soybean Yellow,Below FAQ,24,Qtl,3730,89604,,15-03-2026,,,1
+MS11619,26-03-2026,PUR,F1317,Narayan Choudhary,9794158119,Depalpur,Kali soya,Damaged,60,Qtl,3940,236224,Indore mandi,02-04-2026,dagi,wet,3
+MS11585,22-03-2026,Purchase,F1071,Rajendra Panwar,9110749903,Pithampur,JS-9560,Good,6,Qtl,4580,27480,Dewas mandi,01/04/26,kachra,9.5,2%
+MS11516,24-03-2026,PUR,F1406,Mohan Rajput,9567655118,Sanwer,Soybean Yellow,B,40,Bag,3640,87383,Plant gate,26/03/26,,,2
+MS11524,19-Mar-26,Purchase,F1202,Bherulal Mukati,9215593099,Mhow,Soyabean,A,12,Qtl,4650,55858,,29/03/26,,,2%
+MS11627,19-Mar-26,Kharidi,F1361,Dinesh Dangi,,Dewas,Kali soya,Good,75,Bag,4160,187347,Dewas mandi,2026-03-22,,12,3
+MS11533,2026-03-09,Kharidi,F1244,Narayan Choudhary,,Pithampur,Black,B,30,Bag,39.91,71834,Plant gate,16/03/26,moisture,10,1
+MS11606,18-Mar-26,Kharidi,F1201,Dinesh Dangi,9963081890,Pithampur,Kali soya,FAQ,30,Qtl,4760,142681,Plant gate,25-Mar-26,,13%,2%
+MS11611,01-03-2026,Purchase,F1347,Mohan Dangi,9197299980,Hatod,Soyabean,B,6000,Kg,3660,219419,Indore mandi,,,9.5,2
+MS11628,04-03-2026,PUR,F1191,Bherulal Patel,9402471827,Ujjain,Black,A,12,Qtl,4080,48950,Plant gate,2026-03-06,kachra,14,2
+MS11671,18/03/26,Sale,E2,Refined oil (own brand),,,Soyabean,Damaged,1800,Bag,3870,4182234,Own plant,,dagi,,
+MS11569,12-03-2026,Purchase,F1120,Santosh Dangi,9640464643,Mhow,Soybean Yellow,Damaged,75,Bag,4080,183816,Indore mandi,22-03-2026,moisture,13%,2
+MS11485,21-Mar-26,Purchase,F1299,Santosh Patel,,Betma,JS-9560,Good,6,Qtl,4340,26052,Dewas mandi,04/04/26,,9.5,0.5
+MS11660,2026-03-20,Sale,F1,DOC export,,,SOYA,A,720,Qtl,45.25,3257998,Indore,27/03/26,dagi,,
+MS11655,2026-03-28,Kharidi,F1054,Bhagwan Yadav,9235574201,Gautampura,Soyabean,Below FAQ,3000,Kg,4080,122305,Plant gate,,rain,11,
+MS11481,04/03/26,Kharidi,F1235,Kailash Dangi,9509841823,Sanwer,Yellow,FAQ,24,Qtl,4390,105255,Plant gate,5-Mar-26,moisture,10,
+MS11558,01/03/26,PUR,F1002,Gopal Rajput,9132203276,Pithampur,Soyabean,A,6,Qtl,4420,26544,Indore mandi,2026-03-04,kachra,10,0.5
+MS11486,12/03/26,PUR,F1390,Dinesh Patidar,,Depalpur,Soyabean,FAQ,24,Qtl,4800,115205,Dewas mandi,19-Mar-26,,11,
+MS11580,15-Mar-26,PUR,F1230,Ramesh Choudhary,9163978364,Mhow,SOYA,Kachra,30,Qtl,3590,107679,Indore mandi,15-03-2026,dagi,9.5,1
+MS11563,23-03-2026,Purchase,F1314,Shivnarayan Malviya,9544191626,Mhow,Black,B,6,Qtl,4220,25342,Dewas mandi,30-03-2026,,wet,0.5

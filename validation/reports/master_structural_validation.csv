@@ -1,0 +1,6 @@
+﻿CHECK,STATUS,DETAILS
+MASTER_FILE_EXISTS,PASS,Master file exists.
+RECORDS_PRESENT,PASS,Records found: 4267
+EXPECTED_COLUMNS,PASS,All expected columns are present.
+UNEXPECTED_COLUMNS,PASS,No unexpected columns.
+DUPLICATE_COLUMN_NAMES,PASS,No duplicate column names.

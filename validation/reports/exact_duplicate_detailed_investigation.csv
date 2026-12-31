@@ -1,0 +1,109 @@
+﻿DUPLICATE_GROUP_ID,SOURCE_FILE,SOURCE_ROW,TXN_NO,TXN_DATE,TYPE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,MOISTURE,FOREIGN_MATTER
+1,MSP_soybean_2025_12.csv,27,MS10596,19/12/2025,Oil Sale,SOYA,A,360,Qtl,4210.0,1514047,Indore,,
+1,MSP_soybean_2025_12.csv,506,MS10596,19/12/2025,Oil Sale,SOYA,A,360,Qtl,4210.0,1514047,Indore,,
+2,MSP_soybean_2025_12.csv,48,MS10276,14/12/2025,Kharidi,Soyabean,Good,30,Qtl,4000.0,11990,,14,
+2,MSP_soybean_2025_12.csv,432,MS10276,14/12/2025,Kharidi,Soyabean,Good,30,Qtl,4000.0,11990,,14,
+3,MSP_soybean_2025_12.csv,275,MS10481,20/12/2025,Purchase,Soyabean,B,40,Bag,3930.0,94249,Dewas mandi,11,high
+3,MSP_soybean_2025_12.csv,380,MS10481,20/12/2025,Purchase,Soyabean,B,40,Bag,3930.0,94249,Dewas mandi,11,high
+4,MSP_soybean_2025_12.csv,287,MS10233,09/12/2025,PUR,Yellow,FAQ,30,Qtl,45.89,137671,Plant gate,10,high
+4,MSP_soybean_2025_12.csv,376,MS10233,09/12/2025,PUR,Yellow,FAQ,30,Qtl,45.89,137671,Plant gate,10,high
+5,MSP_soybean_2025_12.csv,442,MS10344,23/12/2025,Purchase,Black,Kachra,3000,Kg,3790.0,113720,Dewas mandi,13%,0.5
+5,MSP_soybean_2025_12.csv,605,MS10344,23/12/2025,Purchase,Black,Kachra,3000,Kg,3790.0,113720,Dewas mandi,13%,0.5
+6,MSP_soybean_2026_01.csv,64,MS11090,19/01/2026,Kharidi,Black,Kachra,10,Bag,3740.0,22429,Indore mandi,14,0.5
+6,MSP_soybean_2026_01.csv,454,MS11090,19/01/2026,Kharidi,Black,Kachra,10,Bag,3740.0,22429,Indore mandi,14,0.5
+7,MSP_soybean_2026_01.csv,87,MS10643,31-Jan-26,Purchase,Soybean Yellow,B,40,Bag,38.3,91925,Dewas mandi,,
+7,MSP_soybean_2026_01.csv,121,MS10643,31-Jan-26,Purchase,Soybean Yellow,B,40,Bag,38.3,91925,Dewas mandi,,
+8,MSP_soybean_2026_01.csv,88,MS11014,18/01/2026,Kharidi,Kali soya,B,60,Qtl,4160.0,249644,Plant gate,10,
+8,MSP_soybean_2026_01.csv,232,MS11014,18/01/2026,Kharidi,Kali soya,B,60,Qtl,4160.0,249644,Plant gate,10,
+9,MSP_soybean_2026_01.csv,148,MS10914,18/01/2026,Kharidi,Black,A,18,Qtl,4470.0,80496,Indore mandi,wet,0.5
+9,MSP_soybean_2026_01.csv,161,MS10914,18/01/2026,Kharidi,Black,A,18,Qtl,4470.0,80496,Indore mandi,wet,0.5
+10,MSP_soybean_2026_01.csv,246,MS10758,05/01/2026,PUR,Soybean Yellow,A,90,Qtl,4450.0,400334,Plant gate,12,3
+10,MSP_soybean_2026_01.csv,514,MS10758,05/01/2026,PUR,Soybean Yellow,A,90,Qtl,4450.0,400334,Plant gate,12,3
+11,MSP_soybean_2026_01.csv,398,MS10740,29/01/2026,Kharidi,Soybean Yellow,B,10,Bag,3860.0,23159,,,
+11,MSP_soybean_2026_01.csv,424,MS10740,29/01/2026,Kharidi,Soybean Yellow,B,10,Bag,3860.0,23159,,,
+12,MSP_soybean_2026_02.csv,30,MS11392,16/02/2026,PUR,Kali soya,Below FAQ,600,Kg,3570.0,21396,Dewas mandi,9.5,3
+12,MSP_soybean_2026_02.csv,171,MS11392,16/02/2026,PUR,Kali soya,Below FAQ,600,Kg,3570.0,21396,Dewas mandi,9.5,3
+13,MSP_soybean_2026_02.csv,75,MS11293,03-Feb-26,Purchase,JS-9560,A,30,Qtl,3860.0,115927,Dewas mandi,13%,
+13,MSP_soybean_2026_02.csv,260,MS11293,03-Feb-26,Purchase,JS-9560,A,30,Qtl,3860.0,115927,Dewas mandi,13%,
+14,MSP_soybean_2026_02.csv,97,MS11269,21-Feb-26,Purchase,Black,Below FAQ,10,Bag,3910.0,23476,Dewas mandi,wet,high
+14,MSP_soybean_2026_02.csv,322,MS11269,21-Feb-26,Purchase,Black,Below FAQ,10,Bag,3910.0,23476,Dewas mandi,wet,high
+15,MSP_soybean_2026_02.csv,214,MS11159,14-Feb-26,PUR,Soybean Yellow,Good,40,Bag,4650.0,111527,Indore mandi,11,
+15,MSP_soybean_2026_02.csv,243,MS11159,14-Feb-26,PUR,Soybean Yellow,Good,40,Bag,4650.0,111527,Indore mandi,11,
+16,MSP_soybean_2026_02.csv,238,MS11311,15/02/2026,PUR,JS-9560,Below FAQ,30,Qtl,3550.0,106464,,11,2
+16,MSP_soybean_2026_02.csv,304,MS11311,15/02/2026,PUR,JS-9560,Below FAQ,30,Qtl,3550.0,106464,,11,2
+17,MSP_soybean_2026_02.csv,264,MS11331,28/02/2026,Kharidi,Black,Below FAQ,1800,Kg,4140.0,74583,,10,3
+17,MSP_soybean_2026_02.csv,321,MS11331,28/02/2026,Kharidi,Black,Below FAQ,1800,Kg,4140.0,74583,,10,3
+18,MSP_soybean_2026_03.csv,2,MS11631,26/03/2026,Kharidi,Soyabean,A,30,Qtl,4680.0,140326,Indore mandi,,
+18,MSP_soybean_2026_03.csv,70,MS11631,26/03/2026,Kharidi,Soyabean,A,30,Qtl,4680.0,140326,Indore mandi,,
+19,MSP_soybean_2026_03.csv,28,MS11518,09-Mar-26,Purchase,Black,FAQ,600,Kg,4070.0,24429,Indore mandi,13%,2%
+19,MSP_soybean_2026_03.csv,174,MS11518,09-Mar-26,Purchase,Black,FAQ,600,Kg,4070.0,24429,Indore mandi,13%,2%
+20,MSP_soybean_2026_03.csv,69,MS11578,23/03/2026,Kharidi,Kali soya,Below FAQ,24,Qtl,4030.0,96831,Dewas mandi,12,high
+20,MSP_soybean_2026_03.csv,116,MS11578,23/03/2026,Kharidi,Kali soya,Below FAQ,24,Qtl,4030.0,96831,Dewas mandi,12,high
+21,MSP_soybean_2026_04.csv,2,MS11771,06-Apr-26,Meal Sale,Yellow,Good,72000,Kg,4460.0,3213671,Direct,,
+21,MSP_soybean_2026_04.csv,67,MS11771,06-Apr-26,Meal Sale,Yellow,Good,72000,Kg,4460.0,3213671,Direct,,
+22,MSP_soybean_2026_04.csv,19,MS11706,29/04/2026,PUR,SOYA,B,60,Qtl,3720.0,223087,Plant gate,9.5,1
+22,MSP_soybean_2026_04.csv,71,MS11706,29/04/2026,PUR,SOYA,B,60,Qtl,3720.0,223087,Plant gate,9.5,1
+22,MSP_soybean_2026_04.csv,94,MS11706,29/04/2026,PUR,SOYA,B,60,Qtl,3720.0,223087,Plant gate,9.5,1
+23,MSP_soybean_2026_04.csv,32,MS11730,01-Apr-26,Kharidi,Black,FAQ,24,Qtl,4550.0,109312,Indore mandi,,0.5
+23,MSP_soybean_2026_04.csv,44,MS11730,01-Apr-26,Kharidi,Black,FAQ,24,Qtl,4550.0,109312,Indore mandi,,0.5
+24,MSP_soybean_2026_04.csv,43,MS11702,18/04/2026,PUR,Soybean Yellow,A,18,Qtl,4600.0,82733,,wet,2%
+24,MSP_soybean_2026_04.csv,46,MS11702,18/04/2026,PUR,Soybean Yellow,A,18,Qtl,4600.0,82733,,wet,2%
+25,MSP_soybean_2026_04.csv,62,MS11711,11/04/2026,PUR,JS-9560,A,18,Qtl,4830.0,86907,Indore mandi,,1
+25,MSP_soybean_2026_04.csv,105,MS11711,11/04/2026,PUR,JS-9560,A,18,Qtl,4830.0,86907,Indore mandi,,1
+26,MSP_soybean_2026_05.csv,4,MS11803,30-May-26,Kharidi,JS-9560,Kachra,6,Qtl,3880.0,23256,Dewas mandi,14,1
+26,MSP_soybean_2026_05.csv,43,MS11803,30-May-26,Kharidi,JS-9560,Kachra,6,Qtl,3880.0,23256,Dewas mandi,14,1
+27,MSP_soybean_2026_05.csv,8,MS11779,15/05/2026,Kharidi,Kali soya,A,90,Qtl,4250.0,382808,Plant gate,10,
+27,MSP_soybean_2026_05.csv,21,MS11779,15/05/2026,Kharidi,Kali soya,A,90,Qtl,4250.0,382808,Plant gate,10,
+27,MSP_soybean_2026_05.csv,36,MS11779,15/05/2026,Kharidi,Kali soya,A,90,Qtl,4250.0,382808,Plant gate,10,
+28,MSP_soybean_2026_05.csv,25,MS11825,18/05/2026,Oil Sale,Soyabean,Damaged,360,Qtl,4160.0,1498747,Indore,,
+28,MSP_soybean_2026_05.csv,55,MS11825,18/05/2026,Oil Sale,Soyabean,Damaged,360,Qtl,4160.0,1498747,Indore,,
+29,MSP_soybean_2026_05.csv,31,MS11824,22/05/2026,Oil Sale,Kali soya,Below FAQ,540,Qtl,4490.0,2426184,Own plant,,
+29,MSP_soybean_2026_05.csv,53,MS11824,22/05/2026,Oil Sale,Kali soya,Below FAQ,540,Qtl,4490.0,2426184,Own plant,,
+30,MSP_soybean_2026_06.csv,28,MS11926,27/06/2026,Sale,Soybean Yellow,A,216,Qtl,5120.0,1106511,Export,,
+30,MSP_soybean_2026_06.csv,91,MS11926,27/06/2026,Sale,Soybean Yellow,A,216,Qtl,5120.0,1106511,Export,,
+31,MSP_soybean_2026_06.csv,84,MS11915,28-Jun-26,PUR,SOYA,Damaged,90,Qtl,4280.0,385449,Plant gate,14,2%
+31,MSP_soybean_2026_06.csv,87,MS11915,28-Jun-26,PUR,SOYA,Damaged,90,Qtl,4280.0,385449,Plant gate,14,2%
+32,MSP_soybean_2026_07.csv,28,MS12110,03-Jul-26,Kharidi,JS-9560,Good,75,Bag,4560.0,205030,,12,0.5
+32,MSP_soybean_2026_07.csv,212,MS12110,03-Jul-26,Kharidi,JS-9560,Good,75,Bag,4560.0,205030,,12,0.5
+33,MSP_soybean_2026_07.csv,77,MS11954,04/07/2026,PUR,Black,Below FAQ,30,Bag,3980.0,71680,Indore mandi,wet,2%
+33,MSP_soybean_2026_07.csv,130,MS11954,04/07/2026,PUR,Black,Below FAQ,30,Bag,3980.0,71680,Indore mandi,wet,2%
+34,MSP_soybean_2026_07.csv,142,MS11932,02-Jul-26,PUR,Black,Below FAQ,30,Qtl,3890.0,116799,Plant gate,10,0.5
+34,MSP_soybean_2026_07.csv,181,MS11932,02-Jul-26,PUR,Black,Below FAQ,30,Qtl,3890.0,116799,Plant gate,10,0.5
+35,MSP_soybean_2026_07.csv,158,MS11976,09-Jul-26,PUR,SOYA,FAQ,45,Qtl,4840.0,217749,,,2
+35,MSP_soybean_2026_07.csv,194,MS11976,09-Jul-26,PUR,SOYA,FAQ,45,Qtl,4840.0,217749,,,2
+36,MSP_soybean_2026_08.csv,52,MS12205,10/08/2026,Kharidi,Soybean Yellow,Good,60,Qtl,4450.0,266960,Plant gate,11,3
+36,MSP_soybean_2026_08.csv,144,MS12205,10/08/2026,Kharidi,Soybean Yellow,Good,60,Qtl,4450.0,266960,Plant gate,11,3
+37,MSP_soybean_2026_08.csv,61,MS12493,09/08/2026,Meal Sale,Black,FAQ,240,Bag,5090.0,732910,Export,,
+37,MSP_soybean_2026_08.csv,114,MS12493,09/08/2026,Meal Sale,Black,FAQ,240,Bag,5090.0,732910,Export,,
+38,MSP_soybean_2026_08.csv,123,MS12495,16/08/2026,Sale,SOYA,Below FAQ,900,Bag,4040.0,2180681,Direct,,
+38,MSP_soybean_2026_08.csv,321,MS12495,16/08/2026,Sale,SOYA,Below FAQ,900,Bag,4040.0,2180681,Direct,,
+39,MSP_soybean_2026_08.csv,167,MS12438,24/08/2026,Kharidi,Black,Kachra,6,Qtl,44.95,26972,Indore mandi,9.5,high
+39,MSP_soybean_2026_08.csv,249,MS12438,24/08/2026,Kharidi,Black,Kachra,6,Qtl,44.95,26972,Indore mandi,9.5,high
+40,MSP_soybean_2026_08.csv,205,MS12235,27/08/2026,PUR,Black,FAQ,18,Qtl,4570.0,82251,Plant gate,11,1
+40,MSP_soybean_2026_08.csv,287,MS12235,27/08/2026,PUR,Black,FAQ,18,Qtl,4570.0,82251,Plant gate,11,1
+41,MSP_soybean_2026_08.csv,271,MS12415,08/08/2026,Kharidi,Kali soya,Good,90,Qtl,45.25,407255,Dewas mandi,9.5,3
+41,MSP_soybean_2026_08.csv,281,MS12415,08/08/2026,Kharidi,Kali soya,Good,90,Qtl,45.25,407255,Dewas mandi,9.5,3
+42,MSP_soybean_2026_09.csv,8,MS12938,03/09/2026,Oil Sale,Black,A,360,Qtl,4810.0,1732737,Direct,,
+42,MSP_soybean_2026_09.csv,117,MS12938,03/09/2026,Oil Sale,Black,A,360,Qtl,4810.0,1732737,Direct,,
+43,MSP_soybean_2026_09.csv,20,MS12517,16/09/2026,Purchase,SOYA,FAQ,6,Qtl,4500.0,27006,Indore mandi,wet,0.5
+43,MSP_soybean_2026_09.csv,118,MS12517,16/09/2026,Purchase,SOYA,FAQ,6,Qtl,4500.0,27006,Indore mandi,wet,0.5
+44,MSP_soybean_2026_09.csv,21,MS12902,02/09/2026,PUR,Black,Good,90,Qtl,4760.0,428149,Plant gate,10,high
+44,MSP_soybean_2026_09.csv,382,MS12902,02/09/2026,PUR,Black,Good,90,Qtl,4760.0,428149,Plant gate,10,high
+45,MSP_soybean_2026_09.csv,127,MS12939,03/09/2026,Sale,Kali soya,FAQ,360,Qtl,4200.0,1513769,Own plant,,
+45,MSP_soybean_2026_09.csv,413,MS12939,03/09/2026,Sale,Kali soya,FAQ,360,Qtl,4200.0,1513769,Own plant,,
+46,MSP_soybean_2026_09.csv,345,MS12667,18/09/2026,Purchase,SOYA,Good,6,Qtl,4330.0,25999,Dewas mandi,wet,1
+46,MSP_soybean_2026_09.csv,368,MS12667,18/09/2026,Purchase,SOYA,Good,6,Qtl,4330.0,25999,Dewas mandi,wet,1
+47,MSP_soybean_2026_10.csv,94,MS13339,16/10/2026,PUR,JS-9560,A,45,Qtl,4730.0,212790,Dewas mandi,wet,high
+47,MSP_soybean_2026_10.csv,314,MS13339,16/10/2026,PUR,JS-9560,A,45,Qtl,4730.0,212790,Dewas mandi,wet,high
+48,MSP_soybean_2026_10.csv,378,MS13521,12/10/2026,Purchase,Black,Below FAQ,30,Qtl,4160.0,124772,Plant gate,,
+48,MSP_soybean_2026_10.csv,455,MS13521,12/10/2026,Purchase,Black,Below FAQ,30,Qtl,4160.0,124772,Plant gate,,
+49,MSP_soybean_2026_10.csv,421,MS13423,16/10/2026,Purchase,Soybean Yellow,FAQ,1200,Kg,4930.0,59166,,14,0.5
+49,MSP_soybean_2026_10.csv,539,MS13423,16/10/2026,Purchase,Soybean Yellow,FAQ,1200,Kg,4930.0,59166,,14,0.5
+50,MSP_soybean_2026_11.csv,25,MS14171,21/11/2026,Meal Sale,Kali soya,FAQ,120,Bag,4370.0,314310,Export,,
+50,MSP_soybean_2026_11.csv,604,MS14171,21/11/2026,Meal Sale,Kali soya,FAQ,120,Bag,4370.0,314310,Export,,
+51,MSP_soybean_2026_11.csv,353,MS14158,05/11/2026,Sale,Kali soya,Below FAQ,144,Qtl,3730.0,537114,Direct,,
+51,MSP_soybean_2026_11.csv,527,MS14158,05/11/2026,Sale,Kali soya,Below FAQ,144,Qtl,3730.0,537114,Direct,,
+52,MSP_soybean_2026_11.csv,398,MS14028,30/11/2026,Kharidi,JS-9560,Good,6000,Kg,4080.0,245020,Dewas mandi,,
+52,MSP_soybean_2026_11.csv,480,MS14028,30/11/2026,Kharidi,JS-9560,Good,6000,Kg,4080.0,245020,Dewas mandi,,
+53,MSP_soybean_2026_11.csv,589,MS14022,07/11/2026,Kharidi,Kali soya,Below FAQ,600,Kg,3860.0,20836,Dewas mandi,11,2%
+53,MSP_soybean_2026_11.csv,590,MS14022,07/11/2026,Kharidi,Kali soya,Below FAQ,600,Kg,3860.0,20836,Dewas mandi,11,2%
